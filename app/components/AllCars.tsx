@@ -9,7 +9,7 @@ const cars = [
     title: "SURGE Z",
     description:
       "Premium Electric SUV . 402 km ELTC range",
-    image: "/img/slide-02.jpg",
+    image: "/img/surge-z-hero-1.jpg",
     gradient: "from-red-500 to-orange-500",
     link: "https://www.mevauto.com/", // Add link for each car
   },
@@ -17,7 +17,7 @@ const cars = [
     title: "SURGE H",
     description:
       "Plug-in Hybrid SUV · 200 km EV + 1000 km combined",
-    image: "/img/slide-02.jpg",
+    image: "/img/surge-h-2.jpg",
     gradient: "from-blue-500 to-cyan-500",
     link: "/cars/surge-h",
   },
@@ -25,7 +25,7 @@ const cars = [
     title: "ATLAS",
     description:
       "Heavy-duty cargo platform · Flatbed",
-    image: "/img/slide-03.jpg",
+    image: "/img/atlas-3.jpg",
     gradient: "from-purple-500 to-pink-500",
     link: "/cars/atlas",
   },
@@ -33,7 +33,7 @@ const cars = [
     title: "DELTA",
     description:
       "20-tonne dump truck · 140 kW · 4×2 RHD",
-    image: "/img/atlas.jpg",
+    image: "/img/delta-4.jpg",
     gradient: "from-green-500 to-emerald-500",
     link: "/cars/delta",
   },
@@ -41,7 +41,7 @@ const cars = [
     title: "CURRENT 4.5T",
     description:
       "Light-duty cargo · Urban delivery",
-    image: "/img/alpha.jpg",
+    image: "/img/current-45t-5.jpg",
     gradient: "from-yellow-500 to-amber-500",
     link: "/cars/current-4-5t",
   },
@@ -49,7 +49,7 @@ const cars = [
     title: "CURRENT 8T BEV",
     description:
       "All-electric light-duty truck · RHD",
-    image: "/img/glyder.jpg",
+    image: "/img/current-8t-6.jpg",
     gradient: "from-indigo-500 to-purple-500",
     link: "/cars/current-8t-bev",
   },
